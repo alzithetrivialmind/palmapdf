@@ -89,7 +89,7 @@ USER root
 RUN apk upgrade --no-cache
 USER nginx
 
-COPY --chown=nginx:nginx --from=builder /app/dist /usr/share/nginx/html${BASE_URL%/}
+COPY --chown=nginx:nginx --from=builder /app/dist /usr/share/nginx/html${BASE_URL}
 COPY --chown=nginx:nginx nginx.conf /etc/nginx/nginx.conf
 COPY --chown=nginx:nginx --from=builder /app/security-headers.conf /etc/nginx/security-headers.conf
 COPY --chown=nginx:nginx --from=builder /app/security-headers-docs.conf /etc/nginx/security-headers-docs.conf
