@@ -8,12 +8,11 @@ WORKDIR /app
 COPY package*.json ./
 COPY vendor ./vendor
 ENV HUSKY=0
-RUN npm config set registry https://registry.npmmirror.com && \
-    npm config set fetch-retries 10 && \
-    npm config set fetch-retry-mintimeout 100000 && \
-    npm config set fetch-retry-maxtimeout 600000 && \
-    npm config set fetch-timeout 1000000 && \
-    npm config set maxsockets 10 && \
+RUN npm config set fetch-retries 20 && \
+    npm config set fetch-retry-mintimeout 120000 && \
+    npm config set fetch-retry-maxtimeout 900000 && \
+    npm config set fetch-timeout 3000000 && \
+    npm config set network-timeout 3000000 && \
     npm ci
 COPY . .
 
