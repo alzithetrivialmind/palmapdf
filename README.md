@@ -1,21 +1,9 @@
 <p align="center"><img src="public/images/favicon-no-bg.svg" width="80"></p>
-<h1 align="center">BentoPDF</h1>
-<p align="center">
-  <a href="https://www.digitalocean.com/?refcode=d93c189ef6d0&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge">
-    <img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%203.svg" alt="DigitalOcean Referral Badge">
-  </a>
-</p>
+<h1 align="center">PalmaPDF</h1>
 
-**BentoPDF** is a powerful, privacy-first, client-side PDF toolkit that is self hostable and allows you to manipulate, edit, merge, and process PDF files directly in your browser. No server-side processing is required, ensuring your files remain secure and private.
+**PalmaPDF** is a powerful, privacy-first, client-side PDF toolkit that allows you to manipulate, edit, merge, and process PDF files directly in your browser. No server-side processing is required, ensuring your files remain secure and private.
 
-[![Docker Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fghcr-badge.elias.eu.org%2Fapi%2Falam00000%2Fbentopdf%2Fbentopdf&query=%24.downloadCount&logo=docker&label=Docker%20Downloads&color=blue)](https://github.com/alam00000/bentopdf/pkgs/container/bentopdf) [![Ko-fi](https://img.shields.io/badge/Buy%20me%20a%20Coffee-yellow?logo=kofi&style=flat-square)](https://ko-fi.com/alio01) ![GitHub Stars](https://img.shields.io/github/stars/alam00000/bentopdf?style=social)
-[![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4)](https://github.com/sponsors/alam00000)
-
-![BentoPDF Tools](public/images/bentopdf-tools.png)
-
-### FOSS Hack 2026
-
-[![Watch Demo](https://img.shields.io/badge/Watch%20Demo-FOSS%20Hack%202026-red?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/14Vf62PvHiuf1RKFKtMlAzpbf4QQPLpRF/view?usp=sharing)
+![PalmaPDF Tools](public/images/PalmaPDF-tools.png)
 
 ---
 
@@ -26,7 +14,7 @@
 - [Licensing](#-licensing)
 - [Stargazers over time](#-stargazers-over-time)
 - [Thank You to Our Sponsors](#-thank-you-to-our-sponsors)
-- [Why BentoPDF?](#-why-bentopdf)
+- [Why PalmaPDF?](#-why-PalmaPDF)
 - [Features / Tools Supported](#️-features--tools-supported)
   - [Organize & Manage PDFs](#organize--manage-pdfs)
   - [Edit & Modify PDFs](#edit--modify-pdfs)
@@ -67,9 +55,9 @@ Have questions, feature requests, or want to chat with the community? Join our D
 
 ## 📚 Documentation
 
-[![Documentation](https://img.shields.io/badge/Docs-VitePress-646cff?style=for-the-badge&logo=vite&logoColor=white)](https://bentopdf.com/docs/)
+[![Documentation](https://img.shields.io/badge/Docs-VitePress-646cff?style=for-the-badge&logo=vite&logoColor=white)](https://PalmaPDF.com/docs/)
 
-Visit our [Documentation](https://bentopdf.com/docs/) for:
+Visit our [Documentation](https://PalmaPDF.com/docs/) for:
 
 - **Getting Started** guide
 - **Tools Reference** (50+ tools)
@@ -81,7 +69,7 @@ Visit our [Documentation](https://bentopdf.com/docs/) for:
 
 ## 📜 Licensing
 
-BentoPDF is **dual-licensed** to fit your needs:
+PalmaPDF is **dual-licensed** to fit your needs:
 
 | License        | Best For                                     | Price              |
 | -------------- | -------------------------------------------- | ------------------ |
@@ -96,11 +84,11 @@ BentoPDF is **dual-licensed** to fit your needs:
 
 > **One-time purchase** · **Unlimited devices & users** · **Lifetime updates** · **No AGPL obligations**
 
-📖 For more details, see our [Licensing Page](https://bentopdf.com/licensing.html)
+📖 For more details, see our [Licensing Page](https://PalmaPDF.com/licensing.html)
 
 ### AGPL Components (Pre-configured via CDN)
 
-BentoPDF does **not** bundle AGPL-licensed processing libraries in its source code, but **pre-configures CDN URLs** so all features work out of the box with zero setup:
+PalmaPDF does **not** bundle AGPL-licensed processing libraries in its source code, but **pre-configures CDN URLs** so all features work out of the box with zero setup:
 
 | Component              | License  | Features Enabled                                                                                    |
 | ---------------------- | -------- | --------------------------------------------------------------------------------------------------- |
@@ -115,13 +103,13 @@ BentoPDF does **not** bundle AGPL-licensed processing libraries in its source co
 
 ## ⭐ Stargazers over time
 
-[![Star History Chart](https://api.star-history.com/svg?repos=alam00000/bentopdf&type=Date)](https://star-history.com/#alam00000/bentopdf&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=alam00000/PalmaPDF&type=Date)](https://star-history.com/#alam00000/PalmaPDF&Date)
 
 ---
 
 ## 💖 Thank You to Our Sponsors
 
-We're incredibly grateful to all our sponsors and supporters who help keep BentoPDF free and open source!
+We're incredibly grateful to all our sponsors and supporters who help keep PalmaPDF free and open source!
 
 [![Sponsor me on GitHub](https://img.shields.io/badge/Become%20a%20Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge)](https://github.com/sponsors/alam00000)
 [![Buy me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20Coffee-yellow?style=for-the-badge&logo=kofi)](https://ko-fi.com/alio01)
@@ -131,18 +119,18 @@ We're incredibly grateful to all our sponsors and supporters who help keep Bento
 
 ---
 
-## ✨ Why BentoPDF?
+## ✨ Why PalmaPDF?
 
 - **Privacy First**: All processing happens in your browser. Your files are never uploaded to a server, guaranteeing 100% privacy.
 - **No Limits**: Manipulate as many files as you want, as often you want. There are no restrictions or upload limits.
-- **High Performance**: Built with modern web technologies, BentoPDF is fast and efficient, handling even large PDF files with ease.
-- **Completely Free**: BentoPDF is a free and open-source tool for everyone.
+- **High Performance**: Built with modern web technologies, PalmaPDF is fast and efficient, handling even large PDF files with ease.
+- **Completely Free**: PalmaPDF is a free and open-source tool for everyone.
 
 ---
 
 ## 🛠️ Features / Tools Supported
 
-BentoPDF offers a comprehensive suite of tools to handle all your PDF needs.
+PalmaPDF offers a comprehensive suite of tools to handle all your PDF needs.
 
 ### Organize & Manage PDFs
 
@@ -288,7 +276,7 @@ BentoPDF offers a comprehensive suite of tools to handle all your PDF needs.
 
 ## 🌍 Translations
 
-BentoPDF is available in multiple languages:
+PalmaPDF is available in multiple languages:
 
 | Language            | Status                                                                                                                    |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -305,13 +293,13 @@ BentoPDF is available in multiple languages:
 | Korean              | [![Korean](https://img.shields.io/badge/Complete-green?style=flat-square)](public/locales/ko/common.json)                 |
 | Russian             | [![Russian](https://img.shields.io/badge/Complete-green?style=flat-square)](public/locales/ru/common.json)                |
 
-Want to help translate BentoPDF into your language? Check out our [Translation Guide](TRANSLATION.md)!
+Want to help translate PalmaPDF into your language? Check out our [Translation Guide](TRANSLATION.md)!
 
 ---
 
 ## 🚀 Getting Started
 
-You can run BentoPDF locally for development or personal use.
+You can run PalmaPDF locally for development or personal use.
 
 ### Prerequisites
 
@@ -321,10 +309,10 @@ You can run BentoPDF locally for development or personal use.
 
 ### 🚀 Quick Start
 
-Run BentoPDF instantly from GitHub Container Registry (Recommended):
+Run PalmaPDF instantly from GitHub Container Registry (Recommended):
 
 ```bash
-docker run -p 3000:8080 ghcr.io/alam00000/bentopdf:latest
+docker run -p 3000:8080 ghcr.io/alam00000/PalmaPDF:latest
 ```
 
 Open your browser at: http://localhost:3000
@@ -335,19 +323,19 @@ Open your browser at: http://localhost:3000
 **Docker Hub:**
 
 ```bash
-docker run -p 3000:8080 bentopdfteam/bentopdf:latest
+docker run -p 3000:8080 PalmaPDFteam/PalmaPDF:latest
 ```
 
 **Podman (GHCR):**
 
 ```bash
-podman run -p 3000:8080 ghcr.io/alam00000/bentopdf:latest
+podman run -p 3000:8080 ghcr.io/alam00000/PalmaPDF:latest
 ```
 
 **Podman (Docker Hub):**
 
 ```bash
-podman run -p 3000:8080 docker.io/bentopdfteam/bentopdf:latest
+podman run -p 3000:8080 docker.io/PalmaPDFteam/PalmaPDF:latest
 ```
 
 > [!NOTE]
@@ -357,20 +345,20 @@ podman run -p 3000:8080 docker.io/bentopdfteam/bentopdf:latest
 
 ### Static Hosting using Netlify, Vercel, and GitHub Pages
 
-It is very straightforward to host your own instance of BentoPDF using a static web page hosting service. Plus, services such as Netlify, Vercel, and GitHub Pages all offer a free tier for getting started. See [Static Hosting](https://github.com/alam00000/bentopdf/blob/main/STATIC-HOSTING.md) for details.
+It is very straightforward to host your own instance of PalmaPDF using a static web page hosting service. Plus, services such as Netlify, Vercel, and GitHub Pages all offer a free tier for getting started. See [Static Hosting](https://github.com/alam00000/PalmaPDF/blob/main/STATIC-HOSTING.md) for details.
 
 ### 🏠 Self-Hosting Locally
 
-Since BentoPDF is fully client-side, all processing happens in the user's browser and no server-side processing is required. This means you can host BentoPDF as simple static files on any web server or hosting platform.
+Since PalmaPDF is fully client-side, all processing happens in the user's browser and no server-side processing is required. This means you can host PalmaPDF as simple static files on any web server or hosting platform.
 
 > [!IMPORTANT]
 > Office file conversion uses LibreOffice WASM, which requires `SharedArrayBuffer`. That means the app must be both cross-origin isolated and served from a secure context. `http://localhost` works for local testing, but `http://192.168.x.x` or other LAN IPs usually require HTTPS even if the server already sends the correct COOP/COEP headers.
 
 **Download from Releases (Recommended):**
 
-The easiest way to self-host is to download the pre-built distribution file from our [GitHub releases](https://github.com/alam00000/bentopdf/releases). Each release includes a `dist-{version}.zip` file that contains all necessary files for self-hosting.
+The easiest way to self-host is to download the pre-built distribution file from our [GitHub releases](https://github.com/alam00000/PalmaPDF/releases). Each release includes a `dist-{version}.zip` file that contains all necessary files for self-hosting.
 
-1. Go to [BentoPDF Releases](https://github.com/alam00000/bentopdf/releases)
+1. Go to [PalmaPDF Releases](https://github.com/alam00000/PalmaPDF/releases)
 2. Download the latest `dist-{version}.zip` file
 3. Extract the zip file
 4. Serve the extracted folder with your preferred web server
@@ -396,8 +384,8 @@ If you prefer to build from source:
 
 ```bash
 # Clone the repository
-git clone https://github.com/alam00000/bentopdf.git
-cd bentopdf
+git clone https://github.com/alam00000/PalmaPDF.git
+cd PalmaPDF
 
 # Install dependencies
 npm install
@@ -417,24 +405,24 @@ npm run preview
 
 **Compression Modes:**
 
-BentoPDF supports different compression modes for optimized builds:
+PalmaPDF supports different compression modes for optimized builds:
 
 ```bash
 # Gzip only (smallest Docker image size)
 npm run build:gzip
-docker build --build-arg COMPRESSION_MODE=g -t bentopdf:gzip .
+docker build --build-arg COMPRESSION_MODE=g -t PalmaPDF:gzip .
 
 # Brotli only (best compression ratio)
 npm run build:brotli
-docker build --build-arg COMPRESSION_MODE=b -t bentopdf:brotli .
+docker build --build-arg COMPRESSION_MODE=b -t PalmaPDF:brotli .
 
 # No compression (fastest build time)
 npm run build:original
-docker build --build-arg COMPRESSION_MODE=o -t bentopdf:original .
+docker build --build-arg COMPRESSION_MODE=o -t PalmaPDF:original .
 
 # All formats (default, maximum browser compatibility)
 npm run build:all
-docker build --build-arg COMPRESSION_MODE=all -t bentopdf:all .
+docker build --build-arg COMPRESSION_MODE=all -t PalmaPDF:all .
 ```
 
 | Mode  | Files Kept  | Use Case                          |
@@ -446,7 +434,7 @@ docker build --build-arg COMPRESSION_MODE=all -t bentopdf:all .
 
 **CDN Optimization:**
 
-BentoPDF can use jsDelivr CDN to serve large WASM files (LibreOffice, Ghostscript, PyMuPDF) for improved performance and reduced bandwidth costs:
+PalmaPDF can use jsDelivr CDN to serve large WASM files (LibreOffice, Ghostscript, PyMuPDF) for improved performance and reduced bandwidth costs:
 
 ```bash
 # Production build with CDN (Recommended)
@@ -469,8 +457,8 @@ Advanced PDF features (PyMuPDF, Ghostscript, CoherentPDF) are pre-configured to 
 The default URLs are set in `.env.production`:
 
 ```bash
-VITE_WASM_PYMUPDF_URL=https://cdn.jsdelivr.net/npm/@bentopdf/pymupdf-wasm@0.11.16/
-VITE_WASM_GS_URL=https://cdn.jsdelivr.net/npm/@bentopdf/gs-wasm@0.1.1/assets/
+VITE_WASM_PYMUPDF_URL=https://cdn.jsdelivr.net/npm/@PalmaPDF/pymupdf-wasm@0.11.16/
+VITE_WASM_GS_URL=https://cdn.jsdelivr.net/npm/@PalmaPDF/gs-wasm@0.1.1/assets/
 VITE_WASM_CPDF_URL=https://cdn.jsdelivr.net/npm/coherentpdf@2.5.5/dist/
 VITE_TESSERACT_WORKER_URL=
 VITE_TESSERACT_CORE_URL=
@@ -491,7 +479,7 @@ docker build \
   --build-arg VITE_TESSERACT_LANG_URL=https://your-server.com/ocr/lang-data \
   --build-arg VITE_TESSERACT_AVAILABLE_LANGUAGES=eng,deu \
   --build-arg VITE_OCR_FONT_BASE_URL=https://your-server.com/ocr/fonts \
-  -t bentopdf .
+  -t PalmaPDF .
 ```
 
 To disable a module (require manual user config via Advanced Settings), set its variable to an empty string.
@@ -512,8 +500,8 @@ For networks with no internet access (government, healthcare, financial, etc.), 
 The included `prepare-airgap.sh` script automates the entire process — downloading WASM packages, building the Docker image, exporting everything into a self-contained bundle with a setup script.
 
 ```bash
-git clone https://github.com/alam00000/bentopdf.git
-cd bentopdf
+git clone https://github.com/alam00000/PalmaPDF.git
+cd PalmaPDF
 
 # Show supported OCR language codes (for --ocr-languages)
 bash scripts/prepare-airgap.sh --list-ocr-languages
@@ -531,8 +519,8 @@ bash scripts/prepare-airgap.sh --wasm-base-url https://internal.example.com/wasm
 This produces a bundle directory containing:
 
 ```
-bentopdf-airgap-bundle/
-  bentopdf.tar              # Docker image
+PalmaPDF-airgap-bundle/
+  PalmaPDF.tar              # Docker image
   *.tgz                     # WASM packages (PyMuPDF, Ghostscript, CoherentPDF, Tesseract)
   tesseract-langdata/       # OCR traineddata files
   ocr-fonts/                # OCR text-layer font files
@@ -543,7 +531,7 @@ bentopdf-airgap-bundle/
 **Transfer the bundle** into the air-gapped network via USB, internal artifact repo, or approved method. Then run the included setup script:
 
 ```bash
-cd bentopdf-airgap-bundle
+cd PalmaPDF-airgap-bundle
 bash setup.sh
 ```
 
@@ -555,8 +543,8 @@ The setup script loads the Docker image, extracts WASM files, and optionally sta
 | Flag                           | Description                                      | Default                           |
 | ------------------------------ | ------------------------------------------------ | --------------------------------- |
 | `--wasm-base-url <url>`        | Where WASMs will be hosted internally            | _(required, prompted if missing)_ |
-| `--image-name <name>`          | Docker image tag                                 | `bentopdf`                        |
-| `--output-dir <path>`          | Output bundle directory                          | `./bentopdf-airgap-bundle`        |
+| `--image-name <name>`          | Docker image tag                                 | `PalmaPDF`                        |
+| `--output-dir <path>`          | Output bundle directory                          | `./PalmaPDF-airgap-bundle`        |
 | `--simple-mode`                | Enable Simple Mode                               | off                               |
 | `--base-url <path>`            | Subdirectory base URL (e.g. `/pdf/`)             | `/`                               |
 | `--language <code>`            | Default UI language (e.g. `fr`, `de`)            | _(none)_                          |
@@ -575,7 +563,7 @@ The setup script loads the Docker image, extracts WASM files, and optionally sta
 The interactive prompt also accepts `list` to print the full supported Tesseract code list and `search <term>` to find matches such as `search german` or `search chi`.
 
 > [!IMPORTANT]
-> WASM files must be served from the **same origin** as the BentoPDF app. Web Workers use `importScripts()` which cannot load scripts cross-origin. For example, if BentoPDF runs at `https://internal.example.com`, the WASM base URL should also be `https://internal.example.com/wasm`.
+> WASM files must be served from the **same origin** as the PalmaPDF app. Web Workers use `importScripts()` which cannot load scripts cross-origin. For example, if PalmaPDF runs at `https://internal.example.com`, the WASM base URL should also be `https://internal.example.com/wasm`.
 
 #### Manual Steps
 
@@ -585,8 +573,8 @@ The interactive prompt also accepts `list` to print the full supported Tesseract
 **Step 1: Download the WASM and OCR packages** (on a machine with internet)
 
 ```bash
-npm pack @bentopdf/pymupdf-wasm@0.11.16
-npm pack @bentopdf/gs-wasm
+npm pack @PalmaPDF/pymupdf-wasm@0.11.16
+npm pack @PalmaPDF/gs-wasm
 npm pack coherentpdf
 npm pack tesseract.js@7.0.0
 npm pack tesseract.js-core@7.0.0
@@ -599,8 +587,8 @@ curl -fsSL https://raw.githack.com/googlefonts/noto-fonts/main/hinted/ttf/NotoSa
 **Step 2: Build the Docker image with internal URLs**
 
 ```bash
-git clone https://github.com/alam00000/bentopdf.git
-cd bentopdf
+git clone https://github.com/alam00000/PalmaPDF.git
+cd PalmaPDF
 
 docker build \
   --build-arg VITE_WASM_PYMUPDF_URL=https://internal-server.example.com/wasm/pymupdf/ \
@@ -610,22 +598,22 @@ docker build \
   --build-arg VITE_TESSERACT_CORE_URL=https://internal-server.example.com/wasm/ocr/core \
   --build-arg VITE_TESSERACT_LANG_URL=https://internal-server.example.com/wasm/ocr/lang-data \
   --build-arg VITE_OCR_FONT_BASE_URL=https://internal-server.example.com/wasm/ocr/fonts \
-  -t bentopdf .
+  -t PalmaPDF .
 ```
 
 **Step 3: Export the Docker image**
 
 ```bash
-docker save bentopdf -o bentopdf.tar
+docker save PalmaPDF -o PalmaPDF.tar
 ```
 
 **Step 4: Transfer into the air-gapped network**
 
 Copy these files via USB drive, internal artifact repository, or approved transfer method:
 
-- `bentopdf.tar` — the Docker image
-- `bentopdf-pymupdf-wasm-0.11.14.tgz` — PyMuPDF WASM package
-- `bentopdf-gs-wasm-*.tgz` — Ghostscript WASM package
+- `PalmaPDF.tar` — the Docker image
+- `PalmaPDF-pymupdf-wasm-0.11.14.tgz` — PyMuPDF WASM package
+- `PalmaPDF-gs-wasm-*.tgz` — Ghostscript WASM package
 - `coherentpdf-*.tgz` — CoherentPDF WASM package
 - `tesseract.js-7.0.0.tgz` — Tesseract worker package
 - `tesseract.js-core-7.0.0.tgz` — Tesseract core runtime package
@@ -636,12 +624,12 @@ Copy these files via USB drive, internal artifact repository, or approved transf
 
 ```bash
 # Load the Docker image
-docker load -i bentopdf.tar
+docker load -i PalmaPDF.tar
 
 # Extract the WASM packages
 mkdir -p ./wasm/pymupdf ./wasm/gs ./wasm/cpdf ./wasm/ocr/core ./wasm/ocr/lang-data ./wasm/ocr/fonts
-tar xzf bentopdf-pymupdf-wasm-0.11.14.tgz -C ./wasm/pymupdf --strip-components=1
-tar xzf bentopdf-gs-wasm-*.tgz -C ./wasm/gs --strip-components=1
+tar xzf PalmaPDF-pymupdf-wasm-0.11.14.tgz -C ./wasm/pymupdf --strip-components=1
+tar xzf PalmaPDF-gs-wasm-*.tgz -C ./wasm/gs --strip-components=1
 tar xzf coherentpdf-*.tgz -C ./wasm/cpdf --strip-components=1
 TEMP_TESS=$(mktemp -d)
 tar xzf tesseract.js-7.0.0.tgz -C "$TEMP_TESS"
@@ -651,8 +639,8 @@ tar xzf tesseract.js-core-7.0.0.tgz -C ./wasm/ocr/core --strip-components=1
 cp ./tesseract-langdata/*.traineddata.gz ./wasm/ocr/lang-data/
 cp ./ocr-fonts/* ./wasm/ocr/fonts/
 
-# Run BentoPDF
-docker run -d -p 3000:8080 --restart unless-stopped bentopdf
+# Run PalmaPDF
+docker run -d -p 3000:8080 --restart unless-stopped PalmaPDF
 ```
 
 Make sure the files are accessible at the URLs you configured in Step 2, including `.../ocr/worker.min.js`, `.../ocr/core`, `.../ocr/lang-data`, and `.../ocr/fonts`.
@@ -674,41 +662,41 @@ Make sure the files are accessible at the URLs you configured in Step 2, includi
 
 **Subdirectory Hosting:**
 
-BentoPDF can also be hosted from a subdirectory (e.g., `example.com/tools/bentopdf/`):
+PalmaPDF can also be hosted from a subdirectory (e.g., `example.com/tools/PalmaPDF/`):
 
 ```bash
 
 # Example:
-# 1. Build the app with the specific BASE_URL. BASE_URL must have a trailing and leading slash. The BASE_URL can be any url of your choice. Here we are using /tools/bentopdf/ as an example.
+# 1. Build the app with the specific BASE_URL. BASE_URL must have a trailing and leading slash. The BASE_URL can be any url of your choice. Here we are using /tools/PalmaPDF/ as an example.
 
-BASE_URL=/tools/bentopdf/ npm run build
+BASE_URL=/tools/PalmaPDF/ npm run build
 
 # 2. Create the nested directory structure inside serve-test (or any folder of your choice for local testing. In case of production, create the nested directory structure inside the root directory)
-mkdir -p serve-test/tools/bentopdf
+mkdir -p serve-test/tools/PalmaPDF
 
 # 3. Copy all files from the 'dist' folder into that nested directory
-cp -r dist/* serve-test/tools/bentopdf/
+cp -r dist/* serve-test/tools/PalmaPDF/
 
 # 4. Serve the 'serve-test' folder
 npx serve serve-test
 ```
 
-The website can be accessible at: `http://localhost:3000/tools/bentopdf/`
+The website can be accessible at: `http://localhost:3000/tools/PalmaPDF/`
 
 The `npm run package` command creates a `dist-{version}.zip` file that you can use for self-hosting.
 
 **Docker Subdirectory Deployment:**
 
-BentoPDF's Docker image also supports the `BASE_URL` build argument for subdirectory deployments:
+PalmaPDF's Docker image also supports the `BASE_URL` build argument for subdirectory deployments:
 
 ```bash
 # Build for subdirectory deployment
-docker build --build-arg BASE_URL=/bentopdf/ -t bentopdf .
+docker build --build-arg BASE_URL=/PalmaPDF/ -t PalmaPDF .
 
 # Run the container
-docker run -p 3000:8080 bentopdf
+docker run -p 3000:8080 PalmaPDF
 
-# The app will be accessible at http://localhost:3000/bentopdf/
+# The app will be accessible at http://localhost:3000/PalmaPDF/
 ```
 
 **Default Language:**
@@ -716,7 +704,7 @@ docker run -p 3000:8080 bentopdf
 Set the default UI language at build time. Users can still switch languages — this only changes the initial default. Supported: `en`, `ar`, `be`, `fr`, `de`, `es`, `zh`, `zh-TW`, `vi`, `tr`, `id`, `it`, `pt`, `nl`, `da`.
 
 ```bash
-docker build --build-arg VITE_DEFAULT_LANGUAGE=fr -t bentopdf .
+docker build --build-arg VITE_DEFAULT_LANGUAGE=fr -t PalmaPDF .
 ```
 
 **Combined with Simple Mode:**
@@ -726,14 +714,14 @@ docker build --build-arg VITE_DEFAULT_LANGUAGE=fr -t bentopdf .
 docker build \
   --build-arg BASE_URL=/tools/pdf/ \
   --build-arg SIMPLE_MODE=true \
-  -t bentopdf-simple .
+  -t PalmaPDF-simple .
 
-docker run -p 3000:8080 bentopdf-simple
+docker run -p 3000:8080 PalmaPDF-simple
 ```
 
 > [!IMPORTANT]
 >
-> - Always include trailing slashes in `BASE_URL` (e.g., `/bentopdf/` not `/bentopdf`)
+> - Always include trailing slashes in `BASE_URL` (e.g., `/PalmaPDF/` not `/PalmaPDF`)
 > - The default value is `/` for root deployment
 
 ### 🚀 Run with Docker Compose / Podman Compose (Recommended)
@@ -744,10 +732,10 @@ For a more robust setup with auto-restart capabilities:
 
 ```yaml
 services:
-  bentopdf:
-    image: ghcr.io/alam00000/bentopdf:latest # Recommended
-    # image: bentopdfteam/bentopdf:latest     # Alternative: Docker Hub
-    container_name: bentopdf
+  PalmaPDF:
+    image: ghcr.io/alam00000/PalmaPDF:latest # Recommended
+    # image: PalmaPDFteam/PalmaPDF:latest     # Alternative: Docker Hub
+    container_name: PalmaPDF
     ports:
       - '3000:8080'
     restart: unless-stopped
@@ -767,18 +755,18 @@ The application will be available at `http://localhost:3000`.
 
 ### 🐧 Podman Quadlet (Systemd Integration)
 
-For Linux production deployments, you can run BentoPDF as a systemd service using [Podman Quadlet](https://docs.podman.io/en/latest/markdown/podman-systemd.unit.5.html).
+For Linux production deployments, you can run PalmaPDF as a systemd service using [Podman Quadlet](https://docs.podman.io/en/latest/markdown/podman-systemd.unit.5.html).
 
-Create `~/.config/containers/systemd/bentopdf.container`:
+Create `~/.config/containers/systemd/PalmaPDF.container`:
 
 ```ini
 [Unit]
-Description=BentoPDF - Privacy-first PDF toolkit
+Description=PalmaPDF - Privacy-first PDF toolkit
 After=network-online.target
 
 [Container]
-Image=ghcr.io/alam00000/bentopdf:latest
-ContainerName=bentopdf
+Image=ghcr.io/alam00000/PalmaPDF:latest
+ContainerName=PalmaPDF
 PublishPort=3000:8080
 AutoUpdate=registry
 
@@ -793,14 +781,14 @@ Then enable and start:
 
 ```bash
 systemctl --user daemon-reload
-systemctl --user enable --now bentopdf
+systemctl --user enable --now PalmaPDF
 ```
 
-For detailed Quadlet configuration, see [Self-Hosting Docker Guide](https://bentopdf.com/docs/self-hosting/docker).
+For detailed Quadlet configuration, see [Self-Hosting Docker Guide](https://PalmaPDF.com/docs/self-hosting/docker).
 
 ### 🏢 Simple Mode for Internal Use
 
-For organizations that want a clean, distraction-free interface focused solely on PDF tools, BentoPDF supports a **Simple Mode** that hides all branding and marketing content.
+For organizations that want a clean, distraction-free interface focused solely on PDF tools, PalmaPDF supports a **Simple Mode** that hides all branding and marketing content.
 
 **What Simple Mode does:**
 
@@ -813,13 +801,13 @@ For more details, see [SIMPLE_MODE.md](SIMPLE_MODE.md).
 
 ### 🎨 Custom Branding
 
-Replace the default BentoPDF logo, name, and footer text with your own. Branding is configured via environment variables at **build time** and works across all deployment methods (Docker, static hosting, air-gapped VMs).
+Replace the default PalmaPDF logo, name, and footer text with your own. Branding is configured via environment variables at **build time** and works across all deployment methods (Docker, static hosting, air-gapped VMs).
 
 | Variable           | Description                             | Default                                 |
 | ------------------ | --------------------------------------- | --------------------------------------- |
-| `VITE_BRAND_NAME`  | Brand name shown in header and footer   | `BentoPDF`                              |
+| `VITE_BRAND_NAME`  | Brand name shown in header and footer   | `PalmaPDF`                              |
 | `VITE_BRAND_LOGO`  | Path to logo file relative to `public/` | `images/favicon-no-bg.svg`              |
-| `VITE_FOOTER_TEXT` | Custom footer/copyright text            | `© 2026 BentoPDF. All rights reserved.` |
+| `VITE_FOOTER_TEXT` | Custom footer/copyright text            | `© 2026 PalmaPDF. All rights reserved.` |
 
 **Docker:**
 
@@ -856,7 +844,7 @@ Tool IDs are the page URL without `.html` — open any tool and look at the URL 
 **Build-time** (baked into the bundle):
 
 ```bash
-docker build --build-arg DISABLE_TOOLS="edit-pdf,sign-pdf,encrypt-pdf" -t bentopdf .
+docker build --build-arg DISABLE_TOOLS="edit-pdf,sign-pdf,encrypt-pdf" -t PalmaPDF .
 ```
 
 **Runtime** (no rebuild — mount a `config.json`):
@@ -870,10 +858,10 @@ docker build --build-arg DISABLE_TOOLS="edit-pdf,sign-pdf,encrypt-pdf" -t bentop
 ```bash
 docker run -d -p 3000:8080 \
   -v ./config.json:/usr/share/nginx/html/config.json:ro \
-  ghcr.io/alam00000/bentopdf:latest
+  ghcr.io/alam00000/PalmaPDF:latest
 ```
 
-Both methods can be combined — the lists are merged. For the full list of tool IDs, see the [self-hosting docs](https://bentopdf.com/docs/self-hosting/docker#disabling-specific-tools).
+Both methods can be combined — the lists are merged. For the full list of tool IDs, see the [self-hosting docs](https://PalmaPDF.com/docs/self-hosting/docker#disabling-specific-tools).
 
 You can also disable specific features inside the PDF Editor (e.g., redaction, forms) without disabling the entire editor. Add `editorDisabledCategories` to your `config.json`:
 
@@ -883,11 +871,11 @@ You can also disable specific features inside the PDF Editor (e.g., redaction, f
 }
 ```
 
-For the full list of editor categories, see the [self-hosting docs](https://bentopdf.com/docs/self-hosting/docker#disabling-editor-features).
+For the full list of editor categories, see the [self-hosting docs](https://PalmaPDF.com/docs/self-hosting/docker#disabling-editor-features).
 
 ### 🔒 Security Features
 
-BentoPDF runs as a non-root user using nginx-unprivileged for enhanced security:
+PalmaPDF runs as a non-root user using nginx-unprivileged for enhanced security:
 
 - **Non-Root Execution**: Container runs with minimal privileges using nginx-unprivileged
 - **Port 8080**: Uses high port number to avoid requiring root privileges (configurable via `PORT` env var)
@@ -896,16 +884,16 @@ BentoPDF runs as a non-root user using nginx-unprivileged for enhanced security:
 #### Basic Usage
 
 ```bash
-docker build -t bentopdf .
-docker run -p 8080:8080 bentopdf
+docker build -t PalmaPDF .
+docker run -p 8080:8080 PalmaPDF
 ```
 
 #### Custom Port
 
-By default, BentoPDF listens on port `8080` inside the container. To change this, set the `PORT` environment variable:
+By default, PalmaPDF listens on port `8080` inside the container. To change this, set the `PORT` environment variable:
 
 ```bash
-docker run -p 3000:9090 -e PORT=9090 ghcr.io/alam00000/bentopdf:latest
+docker run -p 3000:9090 -e PORT=9090 ghcr.io/alam00000/PalmaPDF:latest
 ```
 
 | Variable | Description                    | Default |
@@ -918,10 +906,10 @@ For environments that require running as a specific non-root user (e.g., NAS dev
 
 ```bash
 # Build the non-root image
-docker build -f Dockerfile.nonroot -t bentopdf-nonroot .
+docker build -f Dockerfile.nonroot -t PalmaPDF-nonroot .
 
 # Run with custom UID/GID
-docker run -d -p 3000:8080 -e PUID=1000 -e PGID=1000 bentopdf-nonroot
+docker run -d -p 3000:8080 -e PUID=1000 -e PGID=1000 PalmaPDF-nonroot
 ```
 
 | Variable | Description        | Default |
@@ -968,7 +956,7 @@ The **Digital Signature** tool uses a signing library that may need to fetch cer
    ```
 
    > [!IMPORTANT]
-   > Without this step, the proxy will reject all requests from your site with a 403 error. The default only allows `bentopdf.com`.
+   > Without this step, the proxy will reject all requests from your site with a 403 error. The default only allows `PalmaPDF.com`.
 
 4. **Deploy the worker:**
 
@@ -976,7 +964,7 @@ The **Digital Signature** tool uses a signing library that may need to fetch cer
    npx wrangler deploy
    ```
 
-5. **Note your worker URL** (e.g., `https://bentopdf-cors-proxy.your-subdomain.workers.dev`)
+5. **Note your worker URL** (e.g., `https://PalmaPDF-cors-proxy.your-subdomain.workers.dev`)
 
 6. **Set the environment variable when building:**
    ```bash
@@ -987,7 +975,7 @@ The **Digital Signature** tool uses a signing library that may need to fetch cer
    export VITE_CORS_PROXY_URL="https://your-worker-url.workers.dev"
    DOCKER_BUILDKIT=1 docker build \
     --secret id=VITE_CORS_PROXY_URL,env=VITE_CORS_PROXY_URL \
-    -t your-bentopdf .
+    -t your-PalmaPDF .
    ```
 
 #### Production Security Features
@@ -1030,7 +1018,7 @@ npx wrangler deploy
 > [!WARNING]
 > Client-side secrets can be extracted from bundled JavaScript. For production deployments with sensitive requirements, use your own backend server to proxy requests instead of embedding secrets in frontend code.
 
-BentoPDF uses client-side HMAC as a deterrent against casual abuse, but accepts this tradeoff due to its fully client-side architecture. To enable:
+PalmaPDF uses client-side HMAC as a deterrent against casual abuse, but accepts this tradeoff due to its fully client-side architecture. To enable:
 
 ```bash
 # Generate a secret
@@ -1048,24 +1036,24 @@ export VITE_CORS_PROXY_SECRET="your-secret"
 DOCKER_BUILDKIT=1 docker build \
   --secret id=VITE_CORS_PROXY_URL,env=VITE_CORS_PROXY_URL \
   --secret id=VITE_CORS_PROXY_SECRET,env=VITE_CORS_PROXY_SECRET \
-  -t your-bentopdf .
+  -t your-PalmaPDF .
 ```
 
 ### 📦 Version Management
 
-BentoPDF supports semantic versioning with multiple container tags available:
+PalmaPDF supports semantic versioning with multiple container tags available:
 
 **GitHub Container Registry (Recommended):**
 
-- **Latest**: `ghcr.io/alam00000/bentopdf:latest`
-- **Specific Version**: `ghcr.io/alam00000/bentopdf:1.0.0`
-- **Version with Prefix**: `ghcr.io/alam00000/bentopdf:v1.0.0`
+- **Latest**: `ghcr.io/alam00000/PalmaPDF:latest`
+- **Specific Version**: `ghcr.io/alam00000/PalmaPDF:1.0.0`
+- **Version with Prefix**: `ghcr.io/alam00000/PalmaPDF:v1.0.0`
 
 **Docker Hub:**
 
-- **Latest**: `bentopdfteam/bentopdf:latest`
-- **Specific Version**: `bentopdfteam/bentopdf:1.0.0`
-- **Version with Prefix**: `bentopdfteam/bentopdf:v1.0.0`
+- **Latest**: `PalmaPDFteam/PalmaPDF:latest`
+- **Specific Version**: `PalmaPDFteam/PalmaPDF:1.0.0`
+- **Version with Prefix**: `PalmaPDFteam/PalmaPDF:v1.0.0`
 
 #### Quick Release
 
@@ -1089,8 +1077,8 @@ For detailed release instructions, see [RELEASE.md](RELEASE.md).
 1. **Clone the Repository**:
 
    ```bash
-   git clone https://github.com/alam00000/bentopdf.git
-   cd bentopdf
+   git clone https://github.com/alam00000/PalmaPDF.git
+   cd PalmaPDF
    ```
 
 2. **Install Dependencies**:
@@ -1114,8 +1102,8 @@ For detailed release instructions, see [RELEASE.md](RELEASE.md).
 1. **Clone the Repository**:
 
    ```bash
-   git clone https://github.com/alam00000/bentopdf.git
-   cd bentopdf
+   git clone https://github.com/alam00000/PalmaPDF.git
+   cd PalmaPDF
    ```
 
 2. **Run with Docker Compose**:
@@ -1139,7 +1127,7 @@ For detailed release instructions, see [RELEASE.md](RELEASE.md).
 
 ## 🛠️ Tech Stack & Background
 
-BentoPDF was originally built using **HTML**, **CSS**, and **vanilla JavaScript**. As the project grew, it was migrated to a modern stack for better maintainability and scalability:
+PalmaPDF was originally built using **HTML**, **CSS**, and **vanilla JavaScript**. As the project grew, it was migrated to a modern stack for better maintainability and scalability:
 
 - **Vite**: A fast build tool for modern web development.
 - **TypeScript**: For type safety and an improved developer experience.
@@ -1174,7 +1162,7 @@ We welcome contributions from the community! Here's how you can get started:
 3.  Make your changes and commit them with a clear message.
 4.  **Open a Pull Request** and describe the changes you've made.
 
-Have an idea for a new tool or an improvement? [Open an issue](https://github.com/alam00000/bentopdf/issues) to discuss it first.
+Have an idea for a new tool or an improvement? [Open an issue](https://github.com/alam00000/PalmaPDF/issues) to discuss it first.
 
 ### 📖 Contributing to Documentation
 
@@ -1207,7 +1195,7 @@ Documentation files are in the `docs/` folder:
 
 ## Special Thanks
 
-BentoPDF wouldn't be possible without the amazing open-source tools and libraries that power it. We'd like to extend our heartfelt thanks to the creators and maintainers of:
+PalmaPDF wouldn't be possible without the amazing open-source tools and libraries that power it. We'd like to extend our heartfelt thanks to the creators and maintainers of:
 
 **Bundled Libraries:**
 
@@ -1232,6 +1220,6 @@ BentoPDF wouldn't be possible without the amazing open-source tools and librarie
 - **[Ghostscript (GhostPDL)](https://github.com/ArtifexSoftware/ghostpdl)** – For PDF/A conversion and font outlining. _(AGPL-3.0)_
 
 > [!NOTE]
-> AGPL-licensed libraries are not bundled in BentoPDF's source code. They are loaded at runtime from CDN (pre-configured) and can be overridden via environment variables or Advanced Settings.
+> AGPL-licensed libraries are not bundled in PalmaPDF's source code. They are loaded at runtime from CDN (pre-configured) and can be overridden via environment variables or Advanced Settings.
 
 Your work inspires and empowers developers everywhere. Thank you for making open-source amazing!

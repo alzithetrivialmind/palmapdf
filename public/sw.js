@@ -1,11 +1,11 @@
 /**
- * BentoPDF Service Worker
+ * PalmaPDF Service Worker
  * Caches WASM files and static assets for offline support and faster loading
  * Supports both local and CDN delivery with deduplication
  * Version: 1.1.0
  */
 
-const CACHE_VERSION = 'bentopdf-v11';
+const CACHE_VERSION = 'palmapdf-v11';
 const CACHE_NAME = `${CACHE_VERSION}-static`;
 
 const trustedCdnOrigins = new Set(['https://cdn.jsdelivr.net']);
@@ -20,20 +20,14 @@ const buildCriticalAssets = () => [];
 
 self.addEventListener('install', (event) => {
   const CRITICAL_ASSETS = buildCriticalAssets();
-  // console.log('🚀 [ServiceWorker] Installing version:', CACHE_VERSION);
-  // console.log('📍 [ServiceWorker] Base path detected:', basePath || '/');
-  // console.log('📦 [ServiceWorker] Will cache', CRITICAL_ASSETS.length, 'critical assets');
 
   event.waitUntil(
     caches
       .open(CACHE_NAME)
       .then((cache) => {
-        // console.log('[ServiceWorker] Caching critical assets...');
         return cacheInBatches(cache, CRITICAL_ASSETS, 5);
       })
       .then(() => {
-        // console.log('✅ [ServiceWorker] All critical assets cached successfully!');
-        // console.log('⏭️  [ServiceWorker] Skipping waiting, activating immediately...');
         return self.skipWaiting();
       })
       .catch((error) => {
@@ -43,24 +37,23 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  // console.log('🔄 [ServiceWorker] Activating version:', CACHE_VERSION);
-
   event.waitUntil(
     caches
       .keys()
       .then((cacheNames) => {
         return Promise.all(
           cacheNames.map((cacheName) => {
-            if (cacheName.startsWith('bentopdf-') && cacheName !== CACHE_NAME) {
-              // console.log('[ServiceWorker] Deleting old cache:', cacheName);
+            if (
+              (cacheName.startsWith('bentopdf-') ||
+                cacheName.startsWith('palmapdf-')) &&
+              cacheName !== CACHE_NAME
+            ) {
               return caches.delete(cacheName);
             }
           })
         );
       })
       .then(() => {
-        // console.log('✅ [ServiceWorker] Activated successfully!');
-        // console.log('🎯 [ServiceWorker] Taking control of all pages...');
         return self.clients.claim();
       })
   );
@@ -81,7 +74,6 @@ self.addEventListener('fetch', (event) => {
       url.searchParams.has('import') ||
       url.searchParams.has('direct'))
   ) {
-    // console.log('🔧 [Dev Mode] Skipping Vite HMR request:', url.pathname);
     return;
   }
 
@@ -102,9 +94,7 @@ self.addEventListener('fetch', (event) => {
     isLocal &&
     (url.pathname.endsWith('.html') ||
       url.pathname === '/' ||
-      /^\/(en|fr|es|de|zh|zh-TW|vi|tr|id|it|pt|ru|nl|be)(\/|$)/.test(
-        url.pathname
-      ))
+      /^\/(en)(\/|$)/.test(url.pathname))
   ) {
     event.respondWith(networkFirstStrategy(event.request));
   }
@@ -121,11 +111,8 @@ async function cacheFirstStrategyWithDedup(request, isCDN) {
   try {
     const cachedResponse = await findCachedFile(fileName, request.url);
     if (cachedResponse) {
-      // console.log('⚡ [Cache HIT] Instant load:', fileName);
       return cachedResponse;
     }
-
-    // console.log(`📥 [Cache MISS] Downloading from ${isCDN ? 'CDN' : 'local'}:`, fileName);
 
     const networkResponse = await fetch(request);
 
@@ -149,7 +136,6 @@ async function cacheFirstStrategyWithDedup(request, isCDN) {
     return networkResponse;
   } catch (error) {
     if (isCDN) {
-      console.warn(`⚠️ [CDN Failed] Trying local fallback for: ${fileName}`);
       const basePath = getBasePath();
       const localPath = getLocalPathForCDNUrl(url.pathname);
 
@@ -258,7 +244,6 @@ async function networkFirstStrategy(request) {
   } catch (error) {
     const cachedResponse = await caches.match(request);
     if (cachedResponse) {
-      // console.log('[Offline Mode] Serving from cache:', request.url.split('/').pop());
       return cachedResponse;
     }
     throw error;
@@ -382,6 +367,3 @@ self.addEventListener('message', (event) => {
     }
   }
 });
-
-// console.log('🎉 [ServiceWorker] Script loaded successfully! Ready to cache assets.');
-// console.log('📊 [ServiceWorker] Cache version:', CACHE_VERSION);

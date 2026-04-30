@@ -43,6 +43,12 @@ const baseCategories = [
           'Annotate, highlight, redact, comment, add shapes/images, search, and view PDFs',
       },
       {
+        href: import.meta.env.BASE_URL + 'edit-text.html',
+        name: 'Edit PDF Text (on development)',
+        icon: 'ph-text-t',
+        subtitle: 'Directly edit existing text in your PDF document.',
+      },
+      {
         href: import.meta.env.BASE_URL + 'jpg-to-pdf.html',
         name: 'JPG to PDF',
         icon: 'ph-file-jpg',
@@ -199,6 +205,12 @@ const baseCategories = [
         name: 'Create PDF Form',
         icon: 'ph-file-plus',
         subtitle: 'Create fillable PDF forms with drag-and-drop text fields.',
+      },
+      {
+        href: import.meta.env.BASE_URL + 'edit-text.html',
+        name: 'Edit PDF Text (on development)',
+        icon: 'ph-text-t',
+        subtitle: 'Directly edit existing text in your PDF document.',
       },
       {
         href: import.meta.env.BASE_URL + 'remove-blank-pages.html',

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <meta
+      name="title"
+      content="Edit PDF Text (on development) Online Free - Edit PDF Tool | PalmaPDF"
+    />
+    <meta
+      name="description"
+      content="★ Edit PDF text online free - Directly modify PDF text easily ★ No signup ★ Unlimited files ★ Privacy-first ★ Works in browser ★ Fast & secure"
+    />
+    <meta
+      name="keywords"
+      content="edit pdf text, modify pdf text, change pdf text, pdf editor"
+    />
+    <meta name="author" content="PalmaPDF" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.PalmaPDF.com/edit-text" />
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.PalmaPDF.com/edit-text" />
+    <meta
+      property="og:title"
+      content="Edit PDF Text (on development) Online Free - PalmaPDF"
+    />
+    <meta
+      property="og:description"
+      content="★ Edit PDF text online free - Directly modify PDF text easily ★ No signup ★ Unlimited files ★ Privacy-first ★ Works in browser ★ Fast & secure"
+    />
+    <meta
+      property="og:image"
+      content="https://www.PalmaPDF.com/images/og-edit-text.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="PalmaPDF" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.PalmaPDF.com/edit-text" />
+    <meta name="twitter:title" content="Edit PDF Text (on development) Free" />
+    <meta
+      name="twitter:description"
+      content="★ Edit PDF text online free - Directly modify PDF text easily ★"
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.PalmaPDF.com/images/twitter-edit-text.png"
+    />
+    <meta name="twitter:site" content="@PalmaPDF" />
+
+    <!-- Mobile Web App -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Edit PDF Text (dev)" />
+
+    <title>Edit PDF Text (on development) - PalmaPDF</title>
+    <link href="/src/css/styles.css" rel="stylesheet" />
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/images/favicon-192x192.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="512x512"
+      href="/images/favicon-512x512.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/images/apple-touch-icon.png"
+    />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  </head>
+
+  <body class="antialiased bg-gray-900 text-gray-200">
+    {{> navbar }}
+
+    <div class="min-h-screen flex flex-col">
+      <!-- Toolbar -->
+      <div
+        id="editor-toolbar"
+        class="bg-gray-800 border-b border-gray-700 p-2 flex items-center justify-between sticky top-16 z-30 hidden"
+      >
+        <div class="flex items-center gap-4">
+          <button
+            id="back-to-upload"
+            class="p-2 hover:bg-gray-700 rounded-lg transition-colors text-gray-400 hover:text-white"
+            title="Change PDF"
+          >
+            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          </button>
+
+          <div class="h-6 w-px bg-gray-700"></div>
+
+          <div class="flex items-center bg-gray-900 rounded-lg p-1">
+            <button
+              id="tool-select"
+              class="p-2 bg-indigo-600 text-white rounded-md transition-colors"
+              title="Select Tool"
+            >
+              <i data-lucide="mouse-pointer-2" class="w-4 h-4"></i>
+            </button>
+            <button
+              id="tool-text"
+              class="p-2 hover:bg-gray-700 rounded-md transition-colors text-gray-400"
+              title="Add New Text"
+            >
+              <i data-lucide="type" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <div class="h-6 w-px bg-gray-700"></div>
+
+          <div class="flex items-center gap-2">
+            <select
+              id="font-family"
+              class="bg-gray-900 border border-gray-700 rounded px-2 py-1 text-sm text-gray-300"
+            >
+              <option value="Helvetica">Helvetica</option>
+              <option value="Times-Roman">Times New Roman</option>
+              <option value="Courier">Courier</option>
+            </select>
+            <input
+              type="number"
+              id="font-size"
+              value="12"
+              class="w-14 bg-gray-900 border border-gray-700 rounded px-2 py-1 text-sm text-gray-300"
+            />
+            <input
+              type="color"
+              id="text-color"
+              value="#000000"
+              class="w-8 h-8 bg-transparent border-none cursor-pointer"
+            />
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div
+            class="flex items-center gap-2 bg-gray-900 rounded-lg px-3 py-1 text-sm text-gray-400"
+          >
+            <button id="prev-page" class="hover:text-white disabled:opacity-30">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <span id="page-num">1 / 1</span>
+            <button id="next-page" class="hover:text-white disabled:opacity-30">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <button
+            id="save-pdf"
+            class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1.5 rounded-lg font-semibold transition-colors flex items-center gap-2"
+          >
+            <i data-lucide="download" class="w-4 h-4"></i>
+            Save PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="flex-1 flex overflow-hidden">
+        <!-- Sidebar -->
+        <aside
+          id="page-sidebar"
+          class="w-48 bg-gray-800 border-r border-gray-700 overflow-y-auto p-4 hidden"
+        >
+          <h3
+            class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-4"
+          >
+            Pages
+          </h3>
+          <div id="pages-container" class="space-y-4">
+            <!-- Thumbnails here -->
+          </div>
+        </aside>
+
+        <!-- Main Canvas Area -->
+        <main
+          class="flex-1 overflow-auto bg-gray-900 p-8 flex flex-col items-center"
+        >
+          <!-- Initial Upload Screen -->
+          <div id="upload-screen" class="max-w-2xl w-full">
+            <div
+              class="bg-gray-800 rounded-2xl shadow-2xl p-8 border border-gray-700"
+            >
+              <a
+                id="back-to-tools-init"
+                href="index.html"
+                class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 mb-6 font-semibold no-underline"
+              >
+                <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                <span>Back to Tools</span>
+              </a>
+
+              <div class="flex flex-col items-center mb-8">
+                <img
+                  src="/images/logo-palma.png"
+                  alt="PalmaPDF Logo"
+                  class="h-16 w-auto mb-4"
+                />
+                <h1 class="text-3xl font-bold text-white mb-2">
+                  Edit PDF Text (on development)
+                </h1>
+                <p class="text-gray-400">
+                  Directly edit existing text or add new content to your PDF
+                  document.
+                </p>
+              </div>
+
+              <div
+                id="drop-zone"
+                class="border-2 border-dashed border-gray-600 rounded-xl h-64 flex flex-col items-center justify-center bg-gray-900/50 hover:bg-gray-800 transition-all cursor-pointer group"
+              >
+                <div
+                  class="p-4 bg-gray-800 rounded-full mb-4 group-hover:scale-110 transition-transform"
+                >
+                  <i
+                    data-lucide="upload-cloud"
+                    class="w-10 h-10 text-indigo-400"
+                  ></i>
+                </div>
+                <p class="text-gray-300 font-medium">
+                  Click to upload or drag & drop
+                </p>
+                <p class="text-gray-500 text-sm mt-1">
+                  Single PDF file up to 50MB
+                </p>
+                <input
+                  type="file"
+                  id="pdf-input"
+                  class="hidden"
+                  accept="application/pdf"
+                />
+              </div>
+
+              <div class="mt-8 grid grid-cols-3 gap-4">
+                <div
+                  class="text-center p-4 rounded-xl bg-gray-900/30 border border-gray-800"
+                >
+                  <i
+                    data-lucide="shield-check"
+                    class="w-6 h-6 text-indigo-400 mx-auto mb-2"
+                  ></i>
+                  <p class="text-xs font-medium">Privacy First</p>
+                </div>
+                <div
+                  class="text-center p-4 rounded-xl bg-gray-900/30 border border-gray-800"
+                >
+                  <i
+                    data-lucide="zap"
+                    class="w-6 h-6 text-indigo-400 mx-auto mb-2"
+                  ></i>
+                  <p class="text-xs font-medium">Fast Local Processing</p>
+                </div>
+                <div
+                  class="text-center p-4 rounded-xl bg-gray-900/30 border border-gray-800"
+                >
+                  <i
+                    data-lucide="download"
+                    class="w-6 h-6 text-indigo-400 mx-auto mb-2"
+                  ></i>
+                  <p class="text-xs font-medium">Instant Export</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Canvas Container -->
+          <div id="editor-container" class="hidden">
+            <div id="pdf-canvas-container">
+              <canvas id="pdf-render-canvas"></canvas>
+              <div id="editor-overlay"></div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Modals -->
+    <div
+      id="loading-modal"
+      class="hidden fixed inset-0 bg-black/80 backdrop-blur-sm z-[100] flex items-center justify-center"
+    >
+      <div
+        class="bg-gray-800 p-8 rounded-2xl border border-gray-700 flex flex-col items-center"
+      >
+        <div class="solid-spinner mb-4"></div>
+        <p id="loading-text" class="text-white font-medium">
+          Processing your PDF...
+        </p>
+      </div>
+    </div>
+
+    {{> footer }}
+    <script type="module" src="/src/js/utils/lucide-init.ts"></script>
+    <script type="module" src="/src/js/utils/full-width.ts"></script>
+    <script type="module" src="/src/js/utils/simple-mode-footer.ts"></script>
+    <script type="module" src="/src/js/logic/edit-text-page.ts"></script>
+    <script type="module" src="/src/js/mobileMenu.ts"></script>
+    <script type="module" src="/src/js/main.ts"></script>
+  </body>
+</html>

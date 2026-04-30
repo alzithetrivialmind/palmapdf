@@ -2,102 +2,14 @@ import i18next from 'i18next';
 import HttpBackend from 'i18next-http-backend';
 
 // Supported languages
-export const supportedLanguages = [
-  'en',
-  'ar',
-  'be',
-  'ru',
-  'fr',
-  'de',
-  'es',
-  'zh',
-  'zh-TW',
-  'vi',
-  'tr',
-  'id',
-  'it',
-  'pt',
-  'nl',
-  'da',
-  'sv',
-  'ko',
-  'ja',
-  'uk',
-] as const;
+export const supportedLanguages = ['en'] as const;
 export type SupportedLanguage = (typeof supportedLanguages)[number];
 
 export const languageNames: Record<SupportedLanguage, string> = {
   en: 'English',
-  ar: 'العربية',
-  be: 'Беларуская',
-  ru: 'Русский',
-  fr: 'Français',
-  de: 'Deutsch',
-  es: 'Español',
-  zh: '中文',
-  'zh-TW': '繁體中文（台灣）',
-  vi: 'Tiếng Việt',
-  tr: 'Türkçe',
-  id: 'Bahasa Indonesia',
-  it: 'Italiano',
-  pt: 'Português',
-  nl: 'Nederlands',
-  da: 'Dansk',
-  sv: 'Svenska',
-  ko: '한국어',
-  ja: '日本語',
-  uk: 'Українська',
 };
 
 export const getLanguageFromUrl = (): SupportedLanguage => {
-  const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
-  let path = window.location.pathname;
-
-  if (basePath && basePath !== '/' && path.startsWith(basePath)) {
-    path = path.slice(basePath.length) || '/';
-  }
-
-  if (!path.startsWith('/')) {
-    path = '/' + path;
-  }
-
-  const langMatch = path.match(
-    /^\/(en|ar|fr|es|de|zh|zh-TW|vi|tr|id|it|pt|nl|be|da|ko|sv|ru|ja|uk)(?:\/|$)/
-  );
-  if (
-    langMatch &&
-    supportedLanguages.includes(langMatch[1] as SupportedLanguage)
-  ) {
-    return langMatch[1] as SupportedLanguage;
-  }
-
-  const storedLang = localStorage.getItem('i18nextLng');
-  if (
-    storedLang &&
-    supportedLanguages.includes(storedLang as SupportedLanguage)
-  ) {
-    return storedLang as SupportedLanguage;
-  }
-
-  // Check browser language preferences
-  if (typeof navigator !== 'undefined' && navigator.languages) {
-    for (const lang of navigator.languages) {
-      if (supportedLanguages.includes(lang as SupportedLanguage)) {
-        return lang as SupportedLanguage;
-      }
-
-      const primaryLang = lang.split('-')[0];
-      if (supportedLanguages.includes(primaryLang as SupportedLanguage)) {
-        return primaryLang as SupportedLanguage;
-      }
-    }
-  }
-
-  const envLang = import.meta.env?.VITE_DEFAULT_LANGUAGE;
-  if (envLang && supportedLanguages.includes(envLang as SupportedLanguage)) {
-    return envLang as SupportedLanguage;
-  }
-
   return 'en';
 };
 
@@ -136,50 +48,9 @@ export const t = (key: string, options?: Record<string, unknown>): string => {
 };
 
 export const changeLanguage = (lang: SupportedLanguage): void => {
-  if (!supportedLanguages.includes(lang)) return;
-  localStorage.setItem('i18nextLng', lang);
-
-  const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
-  let relativePath = window.location.pathname;
-
-  if (basePath && basePath !== '/' && relativePath.startsWith(basePath)) {
-    relativePath = relativePath.slice(basePath.length) || '/';
-  }
-
-  if (!relativePath.startsWith('/')) {
-    relativePath = '/' + relativePath;
-  }
-
-  let pagePathWithoutLang = relativePath;
-  const langPrefixMatch = relativePath.match(
-    /^\/(en|ar|fr|es|de|zh|zh-TW|vi|tr|id|it|pt|nl|be|da|ko|sv|ru|ja|uk)(\/.*)?$/
-  );
-  if (langPrefixMatch) {
-    pagePathWithoutLang = langPrefixMatch[2] || '/';
-  }
-
-  if (!pagePathWithoutLang.startsWith('/')) {
-    pagePathWithoutLang = '/' + pagePathWithoutLang;
-  }
-
-  let newRelativePath: string;
-  if (lang === 'en') {
-    newRelativePath = pagePathWithoutLang;
-  } else {
-    newRelativePath = `/${lang}${pagePathWithoutLang}`;
-  }
-
-  let newPath: string;
-  if (basePath && basePath !== '/') {
-    newPath = basePath + newRelativePath;
-  } else {
-    newPath = newRelativePath;
-  }
-
-  newPath = newPath.replace(/\/+/g, '/');
-
-  const newUrl = newPath + window.location.search + window.location.hash;
-  window.location.href = newUrl;
+  if (lang !== 'en') return;
+  localStorage.setItem('i18nextLng', 'en');
+  window.location.reload();
 };
 
 // Apply translations to all elements with data-i18n attribute
